@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garage Atlas | Services</title>
+  <link rel="stylesheet" href="styles/Styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Retour à l'accueil">
+        <span class="brand-mark">GA</span>
+        <span class="brand-text">
+          <strong>Garage Atlas</strong>
+          <small>Service automobile</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="nav-link" href="index.html">Accueil</a>
+        <a class="nav-link is-active" href="services.html">Services</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn-primary" href="contact.html#rdv">Prendre RDV</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="page-head">
+      <div class="container">
+        <h1>Nos services</h1>
+        <p class="muted">Choisissez un service et demandez un rendez-vous en 30 secondes.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card">
+            <h2 class="h3">Vidange & entretien</h2>
+            <p>Huile + filtre, vérification des niveaux, inspection visuelle.</p>
+            <ul class="list">
+              <li>Huile régulière ou synthétique</li>
+              <li>Filtre à huile</li>
+              <li>Check rapide</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2 class="h3">Freins</h2>
+            <p>Diagnostic, plaquettes, disques, purge de liquide si nécessaire.</p>
+            <ul class="list">
+              <li>Bruits / vibrations</li>
+              <li>Usure plaquettes</li>
+              <li>Disques</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2 class="h3">Pneus</h2>
+            <p>Changement, équilibrage, rotation, réparation crevaison.</p>
+            <ul class="list">
+              <li>Permutation</li>
+              <li>Équilibrage</li>
+              <li>Pression / valves</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2 class="h3">Inspection</h2>
+            <p>Inspection générale et rapport clair (selon demande).</p>
+            <ul class="list">
+              <li>Contrôle visuel</li>
+              <li>Points de sécurité</li>
+              <li>Conseils</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2 class="h3">Diagnostic</h2>
+            <p>Lecture OBD, analyse symptôme, recommandations.</p>
+            <ul class="list">
+              <li>Voyant moteur</li>
+              <li>Démarrage</li>
+              <li>Perte de puissance</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2 class="h3">Batterie</h2>
+            <p>Test, remplacement, vérification alternateur (selon cas).</p>
+            <ul class="list">
+              <li>Test tension</li>
+              <li>Remplacement</li>
+              <li>Conseils hiver</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="cta">
+          <div class="cta-inner">
+            <div>
+              <h2>Besoin d’un rendez-vous ?</h2>
+              <p class="muted">Dites-nous le service + votre disponibilité.</p>
+            </div>
+            <a class="btn btn-primary" href="contact.html#rdv">Réserver maintenant</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+<!-- Chatbot Widget -->
+<button class="chat-fab" id="chatFab" aria-label="Ouvrir le chatbot">💬</button>
+
+<div class="chatbox" id="chatbox" aria-hidden="true">
+  <div class="chat-header">
+    <div>
+      <strong>Assistant Garage Atlas</strong>
+      <div class="chat-sub">Réponses rapides • RDV • Infos</div>
+    </div>
+    <button class="chat-close" id="chatClose" aria-label="Fermer">✕</button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages"></div>
+
+  <div class="chat-quick">
+    <button class="chip" data-q="horaires">Horaires</button>
+    <button class="chip" data-q="services">Services</button>
+    <button class="chip" data-q="inspection">Prix inspection</button>
+    <button class="chip" data-q="adresse">Adresse</button>
+    <button class="chip" data-q="rdv">Prendre RDV</button>
+  </div>
+
+  <form class="chat-input" id="chatForm">
+    <input id="chatText" type="text" placeholder="Écris: horaires, pneus, freins, rdv..." autocomplete="off" />
+    <button type="submit" class="chat-send">Envoyer</button>
+  </form>
+</div>
+
+<script src="styles/chatbot.js"></script>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span>2025</span> Garage Atlas — Démo test</p>
+      <div class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

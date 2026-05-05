@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garage Atlas | Accueil</title>
+  <link rel="stylesheet" href="styles/Styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Retour à l'accueil">
+        <span class="brand-mark">GA</span>
+        <span class="brand-text">
+          <strong>Garage Atlas</strong>
+          <small>Service automobile</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="nav-link is-active" href="index.html">Accueil</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn-primary" href="contact.html#rdv">Prendre RDV</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Réparations rapides, transparentes et fiables.</h1>
+          <p>
+            Vidange, freins, pneus, inspection et diagnostic.
+            Une équipe pro, des délais clairs, et un service client simple.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="services.html">Voir nos services</a>
+            <a class="btn btn-ghost" href="contact.html">Nous contacter</a>
+          </div>
+
+          <ul class="hero-badges" aria-label="Points forts">
+            <li>✅ Devis clair</li>
+            <li>✅ Service le jour même (selon dispo)</li>
+            <li>✅ Garantie sur la main-d’œuvre</li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-label="Informations rapides">
+          <h2>Infos rapides</h2>
+          <div class="meta">
+            <p><strong>Horaires</strong><br> Lun–Ven : 8h–17h</p>
+            <p><strong>Adresse</strong><br> 123 Rue Exemple, Montréal</p>
+            <p><strong>Téléphone</strong><br> (514) 555-0123</p>
+          </div>
+          <a class="btn btn-secondary" href="contact.html#rdv">Demander un rappel</a>
+
+          <div class="chatbot-teaser">
+            <p class="muted">
+              💬 Démo chatbot : ajoutez votre widget ici plus tard (Botpress/Chatbase).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Pourquoi les clients nous choisissent</h2>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Transparence</h3>
+            <p>On explique le problème, le prix et le délai avant d’intervenir.</p>
+          </article>
+
+          <article class="card">
+            <h3>Qualité</h3>
+            <p>Pièces fiables, outils adaptés, et contrôle final systématique.</p>
+          </article>
+
+          <article class="card">
+            <h3>Rapidité</h3>
+            <p>Priorité aux urgences simples (pneus, batterie, freins) selon disponibilités.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Offres du moment</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Inspection générale</h3>
+            <p>À partir de <strong>69$</strong> (selon le véhicule).</p>
+            <a class="link" href="contact.html#rdv">Réserver</a>
+          </article>
+
+          <article class="card">
+            <h3>Changement d’huile</h3>
+            <p>Huile + filtre. Demandez votre prix en 1 minute.</p>
+            <a class="link" href="contact.html#rdv">Demander un devis</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+<!-- Chatbot Widget -->
+<button class="chat-fab" id="chatFab" aria-label="Ouvrir le chatbot">💬</button>
+
+<div class="chatbox" id="chatbox" aria-hidden="true">
+  <div class="chat-header">
+    <div>
+      <strong>Assistant Garage Atlas</strong>
+      <div class="chat-sub">Réponses rapides • RDV • Infos</div>
+    </div>
+    <button class="chat-close" id="chatClose" aria-label="Fermer">✕</button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages"></div>
+
+  <div class="chat-quick">
+    <button class="chip" data-q="horaires">Horaires</button>
+    <button class="chip" data-q="services">Services</button>
+    <button class="chip" data-q="inspection">Prix inspection</button>
+    <button class="chip" data-q="adresse">Adresse</button>
+    <button class="chip" data-q="rdv">Prendre RDV</button>
+  </div>
+
+  <form class="chat-input" id="chatForm">
+    <input id="chatText" type="text" placeholder="Écris: horaires, pneus, freins, rdv..." autocomplete="off" />
+    <button type="submit" class="chat-send">Envoyer</button>
+  </form>
+</div>
+
+<script src="styles/chatbot.js"></script>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span>2025</span> Garage Atlas — Démo test</p>
+      <div class="footer-links">
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

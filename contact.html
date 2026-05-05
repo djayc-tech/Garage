@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garage Atlas | Contact</title>
+  <link rel="stylesheet" href="styles/Styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Retour à l'accueil">
+        <span class="brand-mark">GA</span>
+        <span class="brand-text">
+          <strong>Garage Atlas</strong>
+          <small>Service automobile</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="nav-link" href="index.html">Accueil</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link is-active" href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn-primary" href="#rdv">Prendre RDV</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="page-head">
+      <div class="container">
+        <h1>Contact</h1>
+        <p class="muted">Pour une démo test : envoyez une demande de RDV ci-dessous.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <section class="card">
+          <h2>Coordonnées</h2>
+          <p><strong>Téléphone :</strong> (514) 555-0123</p>
+          <p><strong>Email :</strong> contact@garageatlas.ca</p>
+          <p><strong>Adresse :</strong> 123 Rue Exemple, Montréal</p>
+          <p><strong>Horaires :</strong> Lun–Ven 8h–17h</p>
+
+          <div class="note">
+            <p class="muted">
+              Astuce : dans une vraie version, tu peux intégrer le chatbot sur cette page
+              pour capter les demandes 24/7.
+            </p>
+          </div>
+        </section>
+
+        <section class="card" id="rdv">
+          <h2>Demande de rendez-vous</h2>
+          <form class="form" action="#" method="post">
+            <label for="nom">Nom complet</label>
+            <input id="nom" name="nom" type="text" placeholder="Ex: jessy djay" required />
+
+            <label for="tel">Téléphone</label>
+            <input id="tel" name="tel" type="tel" placeholder="Ex: 514-555-0123" required />
+
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+              <option value="" selected disabled>Choisir un service</option>
+              <option>Vidange</option>
+              <option>Freins</option>
+              <option>Pneus</option>
+              <option>Inspection</option>
+              <option>Diagnostic</option>
+              <option>Batterie</option>
+            </select>
+
+            <label for="dispo">Disponibilité</label>
+            <input id="dispo" name="dispo" type="text" placeholder="Ex: Mardi 10h / Mercredi après-midi" required />
+
+            <label for="message">Détails (optionnel)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Ex: bruit quand je freine..."></textarea>
+
+            <button class="btn btn-primary" type="submit">Envoyer la demande</button>
+            <p class="muted small">Démo : ce formulaire ne stocke rien (pas de backend).</p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+<!-- Chatbot Widget -->
+<button class="chat-fab" id="chatFab" aria-label="Ouvrir le chatbot">💬</button>
+
+<div class="chatbox" id="chatbox" aria-hidden="true">
+  <div class="chat-header">
+    <div>
+      <strong>Assistant Garage Atlas</strong>
+      <div class="chat-sub">Réponses rapides • RDV • Infos</div>
+    </div>
+    <button class="chat-close" id="chatClose" aria-label="Fermer">✕</button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages"></div>
+
+  <div class="chat-quick">
+    <button class="chip" data-q="horaires">Horaires</button>
+    <button class="chip" data-q="services">Services</button>
+    <button class="chip" data-q="inspection">Prix inspection</button>
+    <button class="chip" data-q="adresse">Adresse</button>
+    <button class="chip" data-q="rdv">Prendre RDV</button>
+  </div>
+
+  <form class="chat-input" id="chatForm">
+    <input id="chatText" type="text" placeholder="Écris: horaires, pneus, freins, rdv..." autocomplete="off" />
+    <button type="submit" class="chat-send">Envoyer</button>
+  </form>
+</div>
+
+<script src="styles/chatbot.js"></script>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span>2025</span> Garage Atlas — Démo test</p>
+      <div class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
